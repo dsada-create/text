@@ -1,0 +1,17 @@
+[project]
+name = "text-tools-mcp"
+version = "0.1.0"
+description = "文本处理工具，包含字数统计、反转文本、大小写转换等功能"
+authors = [{name = "MCP Demo", email = "demo@example.com"}]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "mcp",
+]
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["main"]
